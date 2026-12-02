@@ -26,6 +26,7 @@ ORCID: 0000-0003-4940-886X
 2001-2007, B.C. & M.C., Tokyo University of Agriculture and Technology. Advisor: Dr. Kenshi Sakai  
 
 ## Publications (with peered reviewed)
+- ___Akita, T.*___, submitted, Bias-reduced estimation of contemporary effective population size from sparse sibship data.  
 - Yamamoto, Y., Hirase, S., Uchiyama, K., Hirao, A., ___Akita, T.*___, submitted, Assessing future vulnerability of local fishery stocks under climate change: combining species distribution model projections and population genomic insights.   
 - ___Akita, T.*___, submitted, Demographic stochasticity can drive population variability even in large populations, [PrePrint](https://www.biorxiv.org/content/10.64898/2026.10.07.757207v1)  
 - Wang, X., Uematsu, K., Nakamura, H., ___Akita, T.___, Kimura, K., Li, G., Lin, X., Zhang, D.,  Zhang, XH., Sun, C., Obernosterer, I., Tomaru, Y., Shao, Z., Voolstra, CR., Innan, H.*, Luo, H.*, accepted, Rapid Speciation Characterized by Incomplete Lineage Sorting in the Globally Distributed Bacterium _Sulfitobacter_, **Nature Communications**. 
