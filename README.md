@@ -26,8 +26,8 @@ ORCID: 0000-0003-4940-886X
 2001-2007, B.C. & M.C., Tokyo University of Agriculture and Technology. Advisor: Dr. Kenshi Sakai  
 
 ## Publications (with peered reviewed)
-- ___Akita, T.*___, submitted, Bias-reduced estimation of contemporary effective population size from sparse sibship data.  
-- Yamamoto, Y., Hirase, S., Uchiyama, K., Hirao, A., ___Akita, T.*___, submitted, Assessing future vulnerability of local fishery stocks under climate change: combining species distribution model projections and population genomic insights.   
+- ___Akita, T.*___, submitted, Bias-reduced estimation of contemporary effective population size from sparse sibship data, [PrePrint](https://www.biorxiv.org/content/10.64898/2026.12.01.770665v1)  
+- Yamamoto, Y., Hirase, S., Uchiyama, K., Hirao, A., ___Akita, T.*___, submitted, Assessing future vulnerability of local fishery stocks under climate change: combining species distribution model projections and population genomic insights, [PrePrint](https://doi.org/10.22541/authorea.15013282/v1)     
 - ___Akita, T.*___, submitted, Demographic stochasticity can drive population variability even in large populations, [PrePrint](https://www.biorxiv.org/content/10.64898/2026.10.07.757207v1)  
 - Wang, X., Uematsu, K., Nakamura, H., ___Akita, T.___, Kimura, K., Li, G., Lin, X., Zhang, D.,  Zhang, XH., Sun, C., Obernosterer, I., Tomaru, Y., Shao, Z., Voolstra, CR., Innan, H.*, Luo, H.*, 2026, Rapid Speciation Characterized by Incomplete Lineage Sorting in the Globally Distributed Bacterium _Sulfitobacter_, **Nature Communications**, 17, 11999, [abstract (Open Access)](https://doi.org/10.1038/s41467-026-79425-5)  
 - Hirao, SA., Sakuma, K., ___Akita, T.___, Chiba, SN.*, 2026, Genetic population structure and demographic history of Pacific cod in Japanese waters: Implications for stock identification using SNP markers, **ICES Journal of Marine Science**, 83(10), fsag203. [abstract (Open Access)](https://doi.org/10.1093/icesjms/fsag203)  
